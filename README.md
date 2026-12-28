@@ -5,9 +5,9 @@
 ## Kurulum
 
 1. [Son sürümü aç](https://github.com/CanKiraz/biletradari/releases/latest), `BiletRadari-Setup` ile başlayan dosyayı indir.
-2. Dosyayı çalıştır. Nereye kurulacağını ve masaüstü simgesi isteyip istemediğini sorar, yönetici izni gerekmez.
+2. Dosyayı çalıştır. Nereye kurulacağını ve masaüstü simgesi isteyip istemediğini sorar. Windows yönetici izni isteyince "Evet" de.
 3. Program imzalı olmadığı için Windows "Bilgisayarınızı korudu" uyarısı gösterebilir.
 
-Uygulama Başlat menüsüne eklenir. Yeni sürüm çıkınca açılışta kendisi haber verir, onaylarsan sorusuz günceller.
+Uygulama Başlat menüsüne eklenir. Yeni sürüm çıkınca açılışta kendisi haber verir, onaylarsan günceller (Windows yine izin ister).
 
 Windows 10 veya 11 (64 bit) gerekir.
